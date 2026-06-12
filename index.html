@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./cakes.css">
+
+    <style>
+  .btn-peach {
+    background-color: #c9429c; /* peach shade */
+    color: #fff;
+  }
+
+  .nav-item {
+  margin: 0 15px; /* adjust spacing */
+}
+  .card-text{
+    min-height: 100px;
+}
+  .btn{
+    transition: 0.3s;
+}
+
+  .btn:hover{
+    transform: scale(1.30);
+}
+
+.navbar-brand:hover {
+  color: #d63384;
+  transform: scale(1.30); /* Slightly enlarges the button */
+}
+
+</style>
+</head>
+
+<body>
+
+    <h2 class="text-center" style="font-family: 'Great Vibes', cursive; font-size: 4rem; color: #352e30;">
+  Sweet <img src="./sweet logo.png" alt = "sweet bakery logo" width="45px"> Bakery 
+</h2>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand active mx-3" style="color:#d63384;" href="./cakes.html"><strong>Home</strong></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="navbar-brand active mx-3" aria-current="page" href="#"><b>Gallery</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="navbar-brand" href="./shop.html"><b>Shop</b></a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="navbar-brand " href="#" role="button" >
+            <b>Elements</b>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="navbar-brand" href="./contact.html"><b>Contact Us</b></a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg></button>
+  <span id="cart-count"
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+
+
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div class="card border-0 shadow-sm p-4 py-5" style="background-color: #f8f9fa;">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h1>
+                <br>
+                <br>
+                <span style="font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #d63384;">Delicious</span>
+                <br>
+                <strong>— CAKES FOR YOU</strong>
+            </h1>
+            <p class="text-muted mt-3">Sweet Bakery offers the best cakes and sweets for you.<br> <br>
+                <a href="#" class="btn btn-peach">SHOP NOW </a>
+        </div>
+        <div class="col-md-6 text-center">
+            <img src="./Images/delicious cakes.jpeg" alt="Delicious cake" style="width:350px;  border-radius:10px;">
+        </div>
+    </div>
+</div>
+
+
+
+<div class="container-fluid py-5 bg-light col-lg-6 py-5">
+  <div class="container">
+    <h2 class="text-center" style="font-family: 'Great Vibes', cursive; font-size: 3rem; color: #e75480;">
+  Only Fresh Cakes
+</h2>
+
+    <p class="text-center" style="letter-spacing: 2px; color: #333;">
+          All of our products are made from scratch using family recipes with only the highest quality ingredients. We bake and sell fresh daily to ensure only the best products are sold to our customers.</p>
+    <div class="text-center mt-3">
+        <i class="bi bi-arrow-right-circle-fill fs-4"></i> 
+    </div>
+
+  </div>
+</div>
+
+
+<br>
+
+    
+<div class="container-fluid py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5" style="letter-spacing: 2px; color: #333;">
+      WHAT WE OFFER
+    </h2>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4 d-flex align-items-stretch">
+      
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/party cup cakes.jpeg" class="card-img-top" alt="Party Cupcakes">
+          <div class="card-body">
+            <h5 class="card-title">Party Cupcakes</h5>
+            <p class="card-text">We provide a variety of cupcakes for any party made with high-quality natural ingredients and no preservatives.</p>
+            <h4> ₹299</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/chocolate cake.jpeg" class="card-img-top" alt="Chocolate Cake">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Cakes</h5>
+            <p class="card-text">Moist chocolate sponge layered with rich chocolate cream,
+perfect for every chocolate lover.</p>
+            <h4>₹599</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/red velevt cake.jpeg" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Red Velvet Cakes</h5>
+            <p class="card-text">Indulge in the classic taste of Red Velvet Cakes, moist and layered with creamy frosting. Made with premium ingredients and no preservatives.</p>
+            <h4>₹699</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="./Images/wedding cakes.jpeg" class="card-img-top" alt="Wedding Cake">
+          <div class="card-body">
+            <h5 class="card-title">Wedding Cakes</h5>
+            <p class="card-text">Want to make your wedding unforgettable? Order a unique wedding cake at our bakery.</p>
+            <h4>₹2499</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/black forest cake.jpeg" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Black Forest Cakes</h5>
+            <p class="card-text">Classic chocolate sponge layered with whipped cream and cherries, finished with chocolate shavings.</p>
+            <h4>₹549</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="./Images/butterscotch cake.jpg" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Butterscotch Cakes</h5>
+            <p class="card-text">Soft sponge cake layered with butterscotch cream and crunchy
+caramelized nuts for a delightful sweet taste.</p>
+            <h4> ₹649</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/love-petal-rose-heart-cake.avif" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Rose Petal Heart Cake</h5>
+            <p class="card-text">Beautiful heart-shaped cake with delicate rose frosting, perfect for anniversaries and special celebrations.</p>
+            <h4>₹749</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/kitkat-cake-n-gems-topping-cake.webp" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Gems & KitKat Chocolate Truffle Cake</h5>
+            <p class="card-text">Rich chocolate truffle cake topped with colorful Gems and crunchy KitKat bars.</p>
+            <h4>₹799</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Images/tropical_fruit_n_almond_cake_629.webp" class="card-img-top" alt="Red Velvet Cake">
+          <div class="card-body">
+            <h5 class="card-title">Tropical Fruit n Almond Cake</h5>
+            <p class="card-text">A refreshing fruit cake topped with fresh seasonal fruits,
+whipped cream, and crunchy almond flakes.</p>
+            <h4>₹649</h4>
+            <button class="btn btn-peach order-btn">ORDER NOW</button>
+          
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="./index.js" charset="utf-8"></script>
+
+</body>
+
+
+
+</html>
